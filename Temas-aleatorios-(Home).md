@@ -1,1 +1,0 @@
-Bienvenido a la web de JoseLuis Mayhua Charalla Espinoza, y Albert Guerra Garcia, de 2B.
