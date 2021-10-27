@@ -19,15 +19,15 @@ Una lista de posibles códigos de programación:
 * Visual Basic. NET.
 * Lenguaje de programación R.
 ## Utilización de la información:
-Lenguajes | Uso de lenguajes
---------------------
-C, C++, y C# | 250h
-HTML y HTML5 | 350h
-JavaScript | 250h
-Python | 0h
-PHP | 0h
-SQL | 0h
-Ruby | 0h
-Visual Basic | 150h
-R | 0h
--------------------
+| Lenguajes | Uso de lenguajes |
+| ----------- | -------- |
+| C, C++, y C# | 250h |
+| HTML y HTML5 | 350h |
+| JavaScript | 250h |
+| Python | 0h |
+| PHP | 0h |
+| SQL | 0h |
+| Ruby | 0h |
+| Visual Basic | 150h |
+| R | 0h |
+| --------- | --------- |
