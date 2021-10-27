@@ -30,4 +30,3 @@ Una lista de posibles códigos de programación:
 | Ruby | 0h |
 | Visual Basic | 150h |
 | R | 0h |
-| --------- | --------- |
