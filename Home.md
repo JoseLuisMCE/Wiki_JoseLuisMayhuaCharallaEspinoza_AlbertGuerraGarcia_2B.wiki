@@ -1,1 +1,0 @@
-Welcome to the Wiki_JoseLuisMayhuaCharallaEspinoza_AlbertGuerraGarcia_2B wiki!
