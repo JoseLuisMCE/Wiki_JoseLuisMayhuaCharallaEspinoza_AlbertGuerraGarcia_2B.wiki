@@ -1,1 +1,1 @@
-Bienvenido a la web de Wiki_JoseLuisMayhuaCharallaEspinoza_AlbertGuerraGarcia_2B wiki!
+Bienvenido a la web de JoseLuis Mayhua Charalla Espinoza, y Albert Guerra Garcia, de 2B.
