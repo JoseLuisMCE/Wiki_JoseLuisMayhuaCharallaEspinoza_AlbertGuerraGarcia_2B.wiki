@@ -8,11 +8,11 @@ La duda que tengo respecto a estos tipos de información, son las siguientes im�
 ### HTML
 ![HTML](https://image.flaticon.com/icons/png/512/63/63767.png)
 ### HTML5
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+![HTML5](https://w7.pngwing.com/pngs/201/90/png-transparent-logo-html-html5.png)
 ### JavaScript
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+![JavaScript](https://img1.freepng.es/20180720/bv/kisspng-javascript-logo-html-clip-art-javascript-logo-5b5188b13c2314.0304322315320700652463.jpg)
 ### CSS
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+![CSS](https://e1.pngegg.com/pngimages/326/868/png-clipart-css3-badge-blue-and-white-css-icon-thumbnail.png)
 Una lista de posibles códigos de programación:
 * Lenguaje de programación C, C++ y C#.
 * Java.
