@@ -13,6 +13,7 @@ La duda que tengo respecto a estos tipos de información, son las siguientes im�
 ![JavaScript](https://img1.freepng.es/20180720/bv/kisspng-javascript-logo-html-clip-art-javascript-logo-5b5188b13c2314.0304322315320700652463.jpg)
 ### CSS
 ![CSS](https://e1.pngegg.com/pngimages/326/868/png-clipart-css3-badge-blue-and-white-css-icon-thumbnail.png)
+
 Una lista de posibles códigos de programación:
 * Lenguaje de programación C, C++ y C#.
 * Java.
