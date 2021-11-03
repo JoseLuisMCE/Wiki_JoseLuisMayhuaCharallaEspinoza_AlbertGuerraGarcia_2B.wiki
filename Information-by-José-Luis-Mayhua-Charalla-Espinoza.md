@@ -6,7 +6,7 @@ Hasta momento es la única información que obtendremos, porque solo tengo duda 
 ## Ejemplos de la información:
 La duda que tengo respecto a estos tipos de información, son las siguientes imágenes donde no se si lo puedo usar en GitHub:
 ### HTML
-[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.freepik.es%2Ficonos-gratis%2Fhtml-5-logo_776092.htm&psig=AOvVaw28mrfZfEOSlbROlCHZ_Ss0&ust=1636044303110000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCNiB6c7S_PMCFQAAAAAdAAAAABAV]]
+![HTML](https://image.flaticon.com/icons/png/512/63/63767.png)
 ### HTML5
 [[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
 ### JavaScript
