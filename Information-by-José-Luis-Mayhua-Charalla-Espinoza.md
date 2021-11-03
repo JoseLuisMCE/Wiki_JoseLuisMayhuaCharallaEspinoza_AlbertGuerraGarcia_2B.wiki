@@ -6,9 +6,13 @@ Hasta momento es la única información que obtendremos, porque solo tengo duda 
 ## Ejemplos de la información:
 La duda que tengo respecto a estos tipos de información, son las siguientes imágenes donde no se si lo puedo usar en GitHub:
 ### HTML
+[[https://www.freepik.es/iconos-gratis/html-5-logo_776092.htm]]
 ### HTML5
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
 ### JavaScript
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
 ### CSS
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
 Una lista de posibles códigos de programación:
 * Lenguaje de programación C, C++ y C#.
 * Java.
